@@ -6,7 +6,7 @@ sudo apt install git
 
 cd ~ 
 
-git clone https://github.com/aosucas499/guadalinex.git
+git clone https://github.com/olesur/guadalinex.git
 
 cd guadalinex
 
